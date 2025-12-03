@@ -76,6 +76,8 @@ function checkWishlistItem(id) {
 function removeGame(id) {
   axios.delete(`http://localhost:3000/games/${id}`).then((res) => {
     wishlistItems.pop(res.data);
+    basketItems.pop(res.data)
     localStorage.setItem("wishlistItems", JSON.stringify(wishlistItems));
+    localStorage.setItem("basketItems", JSON.stringify(basketItems));
   });
 }
