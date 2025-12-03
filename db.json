@@ -1,0 +1,18 @@
+{
+  "games": [
+    {
+      "id": "7fa3",
+      "image": "https://media-rockstargames-com.akamaized.net/mfe6/prod/__common/img/7abc917d6fa69155c1ddafde695ce93f.jpg",
+      "title": "Red Dead Redemption 2",
+      "description": "Red Dead Redemption 2 is a 2018 action-adventure game developed and published by Rockstar Games. The game is the third entry in the Red Dead series and a prequel to the 2010 game Red Dead Redemption.",
+      "price": "78"
+    },
+    {
+      "id": "cc26",
+      "image": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.imdb.com%2Ftitle%2Ftt2140553%2F&psig=AOvVaw3F3uhITzHyY4moaEG1UAv6&ust=1764863452215000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCNC70OrioZEDFQAAAAAdAAAAABAE",
+      "title": "Last Of Us",
+      "description": "The Last of Us is an action-adventure video game series and media franchise created by Naughty Dog and published by Sony Interactive Entertainment. The series is set in a post-apocalyptic United States ravaged by cannibalistic humans infected by a mutated fungus in the genus Cordyceps.",
+      "price": "34"
+    }
+  ]
+}

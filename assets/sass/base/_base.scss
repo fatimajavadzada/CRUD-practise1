@@ -1,0 +1,17 @@
+/* Variables */
+$primary-color: #6c5ce7;
+$dark-bg: #1e1e2f;
+$text-light: #fff;
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: $dark-bg;
+  color: $text-light;
+}

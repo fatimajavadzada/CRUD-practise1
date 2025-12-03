@@ -1,0 +1,74 @@
+.add {
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.add-wrapper {
+  max-width: 600px;
+  width: 100%;
+  background: #1c1c1c;
+  padding: 30px;
+  border-radius: 12px;
+  color: #fff;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+.add-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.add-form .input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.add-form label {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.add-form input,
+.add-form textarea {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+
+  background: #2f2f3e; // qaranlıq fon
+  color: #f1f2f6; // açıq yazı
+
+  &::placeholder {
+    color: #dcdde1; // placeholder açıq gri
+  }
+
+  &:focus {
+    box-shadow: 0 0 8px #ff4757; // neon vurğu focus
+  }
+}
+
+.add-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+button.submit-btn {
+  width: 100%;
+  padding: 12px 0;
+  background: #ff4757; // neon qırmızı
+  border: none;
+  color: #f1f2f6; // açıq yazı
+  font-size: 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+
+  &:hover {
+    box-shadow: 0 0 12px #ff4757;
+  }
+}

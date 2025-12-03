@@ -1,0 +1,51 @@
+.header {
+  background: #11111e;
+  padding: 20px 0;
+  border-bottom: 2px solid $primary-color;
+
+  .container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: $primary-color;
+  }
+
+  .nav {
+    display: flex;
+    gap: 25px;
+
+    a {
+      color: $text-light;
+      text-decoration: none;
+      font-size: 18px;
+      transition: 0.3s;
+
+      &:hover {
+        color: $primary-color;
+      }
+    }
+  }
+
+  /* ICONS */
+  .icons {
+    display: flex;
+    gap: 20px;
+
+    .icon-link {
+      color: $text-light;
+      font-size: 22px;
+      transition: 0.3s;
+
+      &:hover {
+        color: $primary-color;
+      }
+    }
+  }
+}
